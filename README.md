@@ -1,4 +1,4 @@
-# Resume Screening System Using NLP
+# FUTURE_ML_03 - Resume Screening System Using NLP
 
 ## Project Overview
 
@@ -174,6 +174,5 @@ The system can be adapted for different roles by changing the job description in
 
 ### **Tanya Balu**<br>
 BE Computer Science <br>
-Machine Learning Intern – Future Interns
 
 This project was completed as part of the **Future Interns Machine Learning Internship (ML Track)** to demonstrate the application of Natural Language Processing (NLP) techniques for resume screening and candidate ranking.
